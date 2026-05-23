@@ -1,0 +1,15 @@
+name: imagegen
+short_description: Generate images using Stability AI (SD3/Ultra/Core).
+long_description: |
+  A robust skill for generating high-quality images, mockups, and textures using Stability AI models.
+  Supports prompt augmentation, batch generation, and local chroma-key background removal for transparency.
+  Requires STABILITY_KEY.
+parameters:
+  - name: STABILITY_KEY
+    description: Stability AI API key
+    required: true
+tools:
+  - name: generate
+    description: Generate a single image.
+  - name: generate-batch
+    description: Generate multiple images concurrently from a JSONL file.

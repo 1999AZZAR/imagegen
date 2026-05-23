@@ -1,0 +1,24 @@
+# Secrets
+*.key
+*.token
+.env
+.env.*
+stability.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.env
+
+# Generation Artifacts
+output/
+tmp/
+generated_images/
+icon-raw.png
+
+# OS
+.DS_Store
